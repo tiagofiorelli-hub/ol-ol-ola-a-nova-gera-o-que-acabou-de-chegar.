@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso Excessivo do Celular • Acessível</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Uso Excessivo do Celular</h1>
+            <p class="subtitle">Problemas na nossa saúde • Versão acessível</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="section">
+            <h2>O que acontece quando usamos demais?</h2>
+            <p>O celular virou uma ferramenta indispensável, mas quando usamos mais de 7-9 horas por dia, ele começa a fazer mal. Aqui estão os problemas reais:</p>
+        </section>
+
+        <section class="section">
+            <h2>Problemas Físicos</h2>
+            <div class="card">
+                <h3>Síndrome do pescoço de texto</h3>
+                <p>Quando inclinamos a cabeça para ver a tela, a pressão na coluna cervical vira de 5 kg para até 27 kg! Dores no pescoço, ombros, rigidez e até hérnias no longo prazo.</p>
+            </div>
+            <div class="card">
+                <h3>Fadiga ocular digital</h3>
+                <p>Olhos secos, ardendo, visão turva e dor de cabeça. A luz azul da tela atrapalha o sono.</p>
+            </div>
+            <div class="card">
+                <h3>Sedentarismo e tendinites</h3>
+                <p>Horas sem se mover aumentam risco de obesidade. Digitação constante causa tendinites no polegar e punho.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Impactos na Saúde Mental e no Sono</h2>
+            <p>O uso excessivo de redes sociais aumenta ansiedade, depressão e irritabilidade. A comparação constante com a vida dos outros cria ansiedade constante. Usar o celular na cama atrasa o sono e deixa a gente cansado o dia inteiro.</p>
+        </section>
+
+        <section class="section">
+            <h2>Como proteger a saúde?</h2>
+            <ul>
+                <li>Estabeleça limites de tempo no celular</li>
+                <li>Use a regra 20-20-20: a cada 20 minutos, olhe para algo a 20 pés de distância por 20 segundos</li>
+                <li>Mantenha o celular na altura dos olhos</li>
+                <li>Deixe o celular fora do quarto 1 hora antes de dormir</li>
+                <li>Pratique atividade física e interações presenciais</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Barra de controle de acessibilidade -->
+    <div class="accessibility-bar">
+        <div class="container">
+            <div class="controls">
+                <button id="decreaseFont" title="Diminuir texto" aria-label="Diminuir tamanho da fonte">
+                    <i class="fas fa-minus"></i>
+                </button>
+                <button id="resetFont" title="Restaurar texto padrão" aria-label="Restaurar tamanho da fonte">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+                <button id="increaseFont" title="Aumentar texto" aria-label="Aumentar tamanho da fonte">
+                    <i class="fas fa-plus"></i>
+                </button>
+
+                <button id="highContrast" title="Alto contraste" aria-label="Ativar alto contraste">
+                    <i class="fas fa-adjust"></i>
+                </button>
+                <button id="darkMode" title="Modo escuro" aria-label="Ativar modo escuro">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <button id="speakBtn" title="Ouvir texto" aria-label="Ouvir o texto em voz alta">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+
+                <button id="skipLink" class="skip-link" aria-label="Pular para o conteúdo principal">
+                    Pular para o conteúdo
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
